@@ -1,0 +1,113 @@
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+body {
+    color: hsl(217, 12%, 63%);
+    background-color:   hsl(216, 12%, 8%);
+    margin: 10%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.rate-box {
+    margin: 0 auto;
+    /* display: flex; */
+    background-color: hsl(213, 19%, 18%);
+    border-radius: 20px;
+    width: 300px;
+    padding: 20px;
+}
+.star {
+    background-color: hsl(210, 7%, 11%);
+    border-radius: 50%;
+    padding: 10px;
+}
+h1 {
+    color: white;
+}
+li{
+    display: inline-flex;
+    list-style-type: none;
+    /* background-color: hsl(210, 7%, 11%);
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    margin: 3px;
+    width: 30px; */
+}
+.number {
+    background-color: hsl(210, 7%, 11%);
+    color: white;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    padding: 17px;
+    margin: 3px;
+    width: 50px;
+    border-style: none;
+}
+.result-img {
+    margin: 2px 57px;
+    background-color: transparent;
+    border-radius: 0%;
+}
+.number:hover {
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(216, 12%, 8%);
+}
+
+.number:focus {
+    background-color: hsl(25, 97%, 53%);
+    color: hsl(216, 12%, 8%);
+}
+.sub{
+    display: block;
+    border-radius: 20px;
+    width: 300px;
+    padding: 13px;
+    margin-top: 19px;
+    margin-bottom: 5px;
+    border-style: none;
+    background-color: hsl(25, 97%, 53%);
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+}
+.result-info {
+    margin: 0 auto;
+    justify-content: center;
+    /* background-color: hsl(213, 19%, 18%);
+    border-radius: 10px;
+    width: 300px;
+    padding: 20px; */
+}
+.sec {
+    /* margin-left: 22px; */
+    padding: 6px;
+}
+.rate-result {
+    border-radius: 25px;
+    margin-left: 72px;
+    text-align: center;
+    color: hsl(25, 97%, 53%);
+    background-color: hsl(216, 12%, 8%);
+    font-size: 15px;
+    padding: 10px;
+    font-size: 14px;
+    opacity: 0.5;
+}
+h2 {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
+.result-p {
+    text-align: center;
+    font-size: 14px;
+}
+.thank {
+    margin-bottom: 12px;
+    margin-left: 72px;
+    width: 130px;
+}
+.hidden{
+    display: none;
+}
